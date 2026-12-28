@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SinyalCare — Katalog HP, Meja Servis &amp; Tukar Tambah</title>
+  <meta name="description" content="SinyalCare Cell &amp; Service: etalase HP baru/second, papan tarif servis bergaransi, lacak struk perbaikan, dan tukar tambah. (Konsep demo portofolio)" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Storefront Bar -->
+  <header class="topbar" id="top">
+    <div class="tb-demo">
+      <span class="mono-tag">DEMO</span>
+      <span>Proyek konsep UMKM Konter HP — portofolio <strong>Roni Kaneka Putra</strong> (harga, stok, nota &amp; alamat bersifat ilustrasi)</span>
+      <a href="../../index.html" class="tb-back">← Portofolio</a>
+    </div>
+
+    <div class="tb-main">
+      <a href="#top" class="wordmark">
+        <span class="wm-sq" aria-hidden="true">SC</span>
+        <span>SinyalCare<small>RAWAMANGUN · EST. DEMO</small></span>
+      </a>
+
+      <div class="tb-status" aria-label="Jam operasional">
+        <span class="live-dot"></span>
+        <span>BUKA SETIAP HARI</span>
+        <span class="sep">/</span>
+        <span>10.00 — 21.30 WIB</span>
+      </div>
+
+      <nav class="tb-nav" id="tbNav" aria-label="Navigasi utama">
+        <a href="#katalog">01 Etalase</a>
+        <a href="#servis">02 Tarif Servis</a>
+        <a href="#nota">03 Nota &amp; Tukar</a>
+        <a href="#lokasi">04 Toko</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">MENU</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Masthead Hero -->
+    <section class="masthead">
+      <div class="mast-top">
+        <div class="mast-kicker">
+          <span>CELL &amp; REPAIR WORKSHOP</span>
+          <span>JAKARTA TIMUR — INDONESIA</span>
+        </div>
+        <h1>Jual HP, ganti layar,<br />beresin baterai — <em>tanpa ribet.</em></h1>
+      </div>
+
+      <div class="mast-grid">
+        <div class="mg-cell mg-intro">
+          <p>Konter gadget lingkungan dengan cek unit 20+ titik, daftar tarif servis yang terbuka di depan, dan nota perbaikan yang bisa dilacak langsung dari HP kamu.</p>
+          <div class="mg-actions">
+            <a href="#katalog" class="btn btn-ink">Buka Etalase HP ↓</a>
+            <a href="#servis" class="btn btn-line">Lihat Tarif Servis</a>
+          </div>
+          <dl class="mg-facts">
+            <div><dt>QC SECOND</dt><dd>20+ Titik Cek</dd></div>
+            <div><dt>LCD / BATERAI</dt><dd>±30–60 Mnt</dd></div>
+            <div><dt>GARANSI</dt><dd>30 Hari Toko</dd></div>
+          </dl>
+        </div>
+
+        <article class="mg-cell mg-spotlight" id="spotlightCard">
+          <div class="cell-label">
+            <span>UNIT PILIHAN MINGGU INI</span>
+            <span class="stamp">SECOND · BH 92%</span>
+          </div>
+          <div class="spot-body">
+            <svg viewBox="0 0 120 148" width="94" height="116" class="spot-svg" aria-hidden="true">
+              <rect x="14" y="8" width="92" height="132" rx="18" fill="#141414" />
+              <rect x="20" y="14" width="80" height="120" rx="13" fill="#e84a27" />
+              <rect x="27" y="22" width="38" height="44" rx="10" fill="rgba(255,255,255,.22)" />
+              <circle cx="38" cy="34" r="7.5" fill="#141414" />
+              <circle cx="52" cy="52" r="7.5" fill="#141414" />
+              <circle cx="52" cy="30" r="3" fill="#fff" opacity=".8" />
+              <text x="60" y="114" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700" fill="#fff">128 GB</text>
+            </svg>
+            <div class="spot-info">
+              <h2>iPhone 13</h2>
+              <p>Fullset box, True Tone &amp; Face ID aktif, layar original mulus.</p>
+              <strong>Rp 7.850.000</strong>
+              <button type="button" class="link-arrow" id="spotOpenBtn">Lihat spesifikasi →</button>
+            </div>
+          </div>
+        </article>
+
+        <aside class="mg-cell mg-ledger">
+          <div class="cell-label">
+            <span>MEJA SERVIS · ANTREAN DEMO</span>
+            <span class="mono-dim">LIVE</span>
+          </div>
+          <div class="ledger-rows" id="heroLedger"></div>
+          <a href="#nota" class="ledger-more">Cek kode nota kamu sendiri →</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Ticker Ribbon -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>HP BARU RESMI</span><b>✦</b>
+        <span>SECOND MULUS TERCEK</span><b>✦</b>
+        <span>GANTI LCD &amp; BATERAI</span><b>✦</b>
+        <span>PORT CHARGER &amp; IC</span><b>✦</b>
+        <span>TUKAR TAMBAH</span><b>✦</b>
+        <span>AKSESORIS &amp; PULSA</span><b>✦</b>
+        <span>HP BARU RESMI</span><b>✦</b>
+        <span>SECOND MULUS TERCEK</span><b>✦</b>
+        <span>GANTI LCD &amp; BATERAI</span><b>✦</b>
+        <span>PORT CHARGER &amp; IC</span><b>✦</b>
+        <span>TUKAR TAMBAH</span><b>✦</b>
+        <span>AKSESORIS &amp; PULSA</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- 01 Catalog: Sticky Sidebar + List/Grid -->
+    <section class="band" id="katalog">
+      <div class="band-head">
+        <span class="sec-num">01</span>
+        <div>
+          <h2>Etalase HP &amp; Aksesoris</h2>
+          <p>Stok dan harga merupakan ilustrasi untuk simulasi konter HP.</p>
+        </div>
+        <div class="view-switch" role="group" aria-label="Mode tampilan katalog">
+          <button type="button" class="vs-btn active" data-view="grid">Grid</button>
+          <button type="button" class="vs-btn" data-view="list">Daftar</button>
+        </div>
+      </div>
+
+      <div class="catalog-shell">
+        <aside class="cat-sidebar">
+          <label class="side-label" for="catSearch">CARI UNIT</label>
+          <input type="search" id="catSearch" class="side-input" placeholder="iPhone, Redmi, GaN..." />
+
+          <span class="side-label">KATEGORI</span>
+          <div class="side-cats" id="sideCats" role="tablist" aria-label="Filter kategori">
+            <button type="button" class="sc-btn active" data-cat="all"><span>Semua Produk</span><b id="cntAll">8</b></button>
+            <button type="button" class="sc-btn" data-cat="baru"><span>HP Baru</span><b id="cntBaru">3</b></button>
+            <button type="button" class="sc-btn" data-cat="second"><span>HP Second Mulus</span><b id="cntSecond">3</b></button>
+            <button type="button" class="sc-btn" data-cat="aksesoris"><span>Aksesoris</span><b id="cntAks">2</b></button>
+          </div>
+
+          <div class="side-note">
+            <strong>Bonus Pembelian</strong>
+            <p>Gratis pasang tempered glass &amp; pindah data dari HP lama untuk pembelian unit di konter.</p>
+          </div>
+        </aside>
+
+        <div class="cat-content">
+          <div class="catalog-items view-grid" id="catalogItems"></div>
+          <p class="empty-box" id="catEmpty" hidden>Tidak ada produk yang cocok dengan pencarianmu.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Service Price Board (Ledger Table) -->
+    <section class="band band-ink" id="servis">
+      <div class="band-head">
+        <span class="sec-num inv">02</span>
+        <div>
+          <h2>Papan Tarif Meja Servis</h2>
+          <p>Pilih jenis perangkat — klik baris kerusakan untuk menyiapkan pesan booking teknisi.</p>
+        </div>
+        <div class="brand-tabs" id="repairTabs" role="tablist" aria-label="Pilih tipe perangkat">
+          <button type="button" class="rt-btn active" data-brand="android">Android</button>
+          <button type="button" class="rt-btn" data-brand="iphone">iPhone</button>
+          <button type="button" class="rt-btn" data-brand="tablet">Tablet</button>
+        </div>
+      </div>
+
+      <div class="board-wrap">
+        <div class="board-header">
+          <span>JENIS PERBAIKAN</span>
+          <span>DURASI</span>
+          <span>GARANSI</span>
+          <span>ESTIMASI TARIF</span>
+          <span></span>
+        </div>
+        <div id="repairBoard"></div>
+      </div>
+
+      <div class="board-summary" id="boardSummary">
+        <div>
+          <span class="bs-kicker">PERBAIKAN DIPILIH</span>
+          <strong id="bsTitle">Ganti LCD / Layar Retak (Android)</strong>
+          <small id="bsNote">Harga final menyesuaikan seri/model &amp; kualitas sparepart.</small>
+        </div>
+        <div class="bs-right">
+          <strong class="bs-price" id="bsPrice">Rp 350.000 — Rp 650.000</strong>
+          <button type="button" class="btn btn-vermilion" id="bsWaBtn">Booking via WA →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Receipt Tracker + Trade-In Matrix -->
+    <section class="band" id="nota">
+      <div class="split-two">
+        <!-- Left: Thermal Receipt Service Tracker -->
+        <div class="st-col">
+          <div class="col-head">
+            <span class="sec-num">03A</span>
+            <div>
+              <h2>Lacak Nota Servis</h2>
+              <p>Masukkan kode nota seperti tercetak di struk konter.</p>
+            </div>
+          </div>
+
+          <form class="nota-form" id="notaForm">
+            <input type="text" id="notaInput" value="SC-102" maxlength="12" placeholder="SC-101" aria-label="Kode nota servis" />
+            <button type="submit" class="btn btn-ink">Cek</button>
+          </form>
+          <div class="nota-samples">
+            <span>Contoh kode:</span>
+            <button type="button" class="sample-btn" data-code="SC-101">SC-101</button>
+            <button type="button" class="sample-btn" data-code="SC-102">SC-102</button>
+            <button type="button" class="sample-btn" data-code="SC-103">SC-103</button>
+          </div>
+
+          <div class="receipt" id="receiptCard" aria-live="polite"></div>
+        </div>
+
+        <!-- Right: Trade-in Matrix -->
+        <div class="st-col trade-col">
+          <div class="col-head">
+            <span class="sec-num">03B</span>
+            <div>
+              <h2>Tukar Tambah Unit</h2>
+              <p>Taksir cepat kondisi HP lamamu sebelum mampir.</p>
+            </div>
+          </div>
+
+          <div class="trade-matrix" id="tradeMatrix">
+            <button type="button" class="tm-row active" data-grade="a">
+              <span class="tm-grade">A</span>
+              <div>
+                <strong>Mulus &amp; Fullset</strong>
+                <small>Box + charger ori, bodi bersih, fungsi 100%</small>
+              </div>
+              <b>85–95%</b>
+            </button>
+            <button type="button" class="tm-row" data-grade="b">
+              <span class="tm-grade">B</span>
+              <div>
+                <strong>Normal Pemakaian</strong>
+                <small>Unit only / lecet wajar, layar &amp; sinyal aman</small>
+              </div>
+              <b>65–80%</b>
+            </button>
+            <button type="button" class="tm-row" data-grade="c">
+              <span class="tm-grade">C</span>
+              <div>
+                <strong>Ada Minus Ringan</strong>
+                <small>Baterai drop, retak halus, atau tombol keras</small>
+              </div>
+              <b>40–65%</b>
+            </button>
+          </div>
+
+          <div class="trade-verdict" id="tradeVerdict"></div>
+
+          <div class="extra-services">
+            <span class="side-label">LAYANAN HARIAN KONTER</span>
+            <ul>
+              <li>Pulsa &amp; Paket Data semua operator</li>
+              <li>Top-up e-wallet &amp; token listrik PLN</li>
+              <li>Backup kontak, WhatsApp &amp; pindah data</li>
+              <li>Pasang tempered glass &amp; anti-gores matte</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Architectural Location & Footer -->
+    <footer class="store-footer" id="lokasi">
+      <div class="sf-grid">
+        <div class="sf-cell">
+          <span class="sf-label">04 / ALAMAT &amp; JAM BUKA</span>
+          <h3>Jl. Pemuda Raya No. 42</h3>
+          <p id="addrText">Rawamangun, Jakarta Timur 13220 (alamat ilustrasi demo)</p>
+          <p class="sf-hours">Senin — Minggu · 10.00 — 21.30 WIB</p>
+          <button type="button" class="btn btn-line btn-sm" id="copyAddrBtn">Salin Alamat</button>
+        </div>
+
+        <div class="sf-cell">
+          <span class="sf-label">KONTAK &amp; KONSULTASI</span>
+          <h3>+62 813-0000-0000</h3>
+          <p>Nomor WhatsApp placeholder untuk keperluan demo. Chat cepat untuk tanya stok, sparepart, atau estimasi tukar tambah.</p>
+          <a href="#servis" class="link-arrow">Booking servis sekarang →</a>
+        </div>
+
+        <div class="sf-cell">
+          <span class="sf-label">TENTANG HALAMAN INI</span>
+          <h3>SinyalCare Cell &amp; Service</h3>
+          <p>Website konsep / demo UMKM Konter HP untuk portofolio <strong>Roni Kaneka Putra</strong>. Seluruh nama toko, stok, harga, nota &amp; kontak adalah ilustrasi.</p>
+          <a href="../../index.html" class="link-arrow">← Kembali ke Portofolio Utama</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Product Modal -->
+  <div class="modal-bg" id="unitModal" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="umTitle">
+      <div class="ms-head">
+        <span class="mono-tag" id="umSku"></span>
+        <button type="button" class="ms-close" id="umClose" aria-label="Tutup">TUTUP ✕</button>
+      </div>
+      <h3 id="umTitle"></h3>
+      <div class="ms-price" id="umPrice"></div>
+      <p id="umDesc"></p>
+      <ul id="umSpecs"></ul>
+      <div class="ms-actions">
+        <button type="button" class="btn btn-line" id="umCancel">Kembali</button>
+        <button type="button" class="btn btn-vermilion" id="umWaBtn">Tanya Unit via WA →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
